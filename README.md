@@ -1,87 +1,123 @@
-
+ 
 <div align="center">
 
-# Hi, I'm Abdelwakil Kharbouche 👋
+# `A35` — Abdelwakil Kharbouche
 
-### Applied Mathematics & Machine Intelligence | AI/ML | Scientific Computing
+### Applied Mathematics · Machine Intelligence · Software Engineering
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/AbdelwakilKHARBOUCHE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://abdelwakil-kharbouche.vercel.app/)
+*Building ideas. Engineering intelligence. Turning knowledge into proof.*
 
-*Exploring the intersection of mathematics, algorithms, and intelligent systems.*
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-A35-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://abdelwakil-kharbouche.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GITHUB-ABDELWAKIL-111111?style=for-the-badge&logo=github)](https://github.com/AbdelwakilKHARBOUCHE)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdelwakil-kharbouche-14b21b234/)
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+# 01 / INTRO
 
-I'm studying **Applied Mathematics for Machine Intelligence (MAIM)** at the Faculté des Sciences Appliquées de Selouane, Nador(UMP), Morocco, with a background in Computer Systems and Networks.
+```text
+IDENTITY      : A35 / Abdelwakil Kharbouche
+FIELD         : Applied Mathematics & Machine Intelligence
+EDUCATION     : Master's Degree — MAIM
+UNIVERSITY    : Université Mohammed Premier
+FOCUS         : AI / ML / Deep Learning / Software Engineering
+LOCATION      : Morocco
+STATUS        : Learning. Building. Experimenting.
+```
 
-I'm interested in understanding the mathematics behind intelligent systems and translating theoretical ideas into practical implementations.
+I'm an Applied Mathematics and Machine Intelligence student interested in the intersection of mathematics, artificial intelligence and software engineering.
 
-- 🧠 Exploring machine learning and deep learning.
-- 📐 Interested in numerical analysis, optimization, and mathematical modeling.
-- 🐍 Developing projects with Python and scientific computing tools.
-- 🔬 Interested in AI/ML research and R&D internships.
-- 🌐 Portfolio: [abdelwakil-kharbouche.vercel.app](https://abdelwakil-kharbouche.vercel.app/)
+I enjoy understanding how things work, experimenting with technologies and transforming complex ideas into practical applications.
 
-## 🛠️ Technologies & Tools
+My approach is simple:
 
-### Programming
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+**Understand → Experiment → Build → Test → Improve.**
 
-### Scientific Computing & AI
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SymPy](https://img.shields.io/badge/SymPy-3B5526?style=flat-square)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pyomo](https://img.shields.io/badge/Pyomo-Optimization-555555?style=flat-square)
+### Current focus
 
-### Development
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+- Artificial Intelligence & Machine Learning
+- Deep Learning and Neural Networks
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Applied Mathematics and Probability
+- Software Engineering and AI-powered applications
 
-### Systems & Networking
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Cisco](https://img.shields.io/badge/Networking-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
+### Technologies
 
-## 🚀 Featured Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css,react,tailwind,vite,firebase,git,github,vscode,linux&theme=dark" />
+</p>
 
-<!-- Replace these descriptions and links with verified repositories. -->
+---
 
-### 📐 Numerical Methods & Differential Equations
-Implementation and comparison of numerical solvers, including Euler, Heun, RK2, and RK4, with mathematical analysis and visualization.
+# 02 / STATS
 
-### 🌡️ Two-Dimensional Heat Diffusion
-Numerical simulation using iterative methods such as Jacobi, with an emphasis on convergence and computational analysis.
+### GitHub Overview
 
-### 🛰️ GPS Positioning & Numerical Optimization
-Exploration of coordinate transformations, Jacobians, and iterative numerical techniques.
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbdelwakilKHARBOUCHE&show_icons=true&hide_border=true&bg_color=080D18&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelwakilKHARBOUCHE&layout=compact&hide_border=true&bg_color=080D18&title_color=00D9FF&text_color=C9D1D9" />
+</p>
 
-### 🐍 Python Applications
-Interactive applications, image processing, algorithms, and GUI development.
+### Contribution Streak
 
-## 📊 GitHub Statistics
+<p align="center">
+  <img width="80%" src="https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
+</p>
 
-<div align="center">
+### Contribution Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbdelwakilKHARBOUCHE&show_icons=true&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE&bg_color=080D18&color=00D9FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelwakilKHARBOUCHE&layout=compact&theme=tokyonight&hide_border=true)
+---
 
-</div>
+# 03 / PROOF
+
+> Less talking. More building.
+
+### Selected Projects
+
+| Project | Description | Domain |
+|---|---|---|
+| **MLP — My Life Planner** | Personal productivity and life-management platform | Software / AI |
+| **AURA** | AI-powered personal assistant | Artificial Intelligence |
+| **MAIM Knowledge Assistant** | Academic RAG assistant for research and knowledge retrieval | LLM / RAG |
+| **PROBA LAB** | Probability, statistics and simulation practical work | Applied Mathematics |
+| **A35 PROBA LAB** | Academic learning and experimentation | Mathematics |
+
+### Technical Experiments
+
+- Numerical methods: Euler, Heun, RK2 and RK4.
+- Machine Learning: MLP, classification and prediction.
+- RAG architectures: embeddings, FAISS and reranking.
+- Computer vision: OpenCV and YOLO experiments.
+- Scientific computing: Python, NumPy, SymPy and Matplotlib.
+
+### Real Work & Evidence
+
+**Explore the actual source code, implementations and development history:**
+
+- [All public repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)
+- [Portfolio & selected work](https://abdelwakil-kharbouche.vercel.app/)
+- [GitHub contribution history](https://github.com/AbdelwakilKHARBOUCHE?tab=overview)
+- [Professional profile](https://www.linkedin.com/in/abdelwakil-kharbouche-14b21b234/)
+
+*Project descriptions represent my development and academic work. Explore the repositories for implementation details and available demonstrations.*
 
 ---
 
 <div align="center">
 
-### Building, experimenting, and learning — one project at a time.
+### A35 / PERSONAL PHILOSOPHY
 
-[Portfolio](https://abdelwakil-kharbouche.vercel.app/) · [GitHub](https://github.com/AbdelwakilKHARBOUCHE)
+**"Become better than yesterday, not better than everyone."**
+
+Building in silence. Letting the work speak.
+
+<img src="https://img.shields.io/badge/ENGINEERED%20BY-A35-00D9FF?style=for-the-badge&labelColor=080D18" />
 
 </div>
