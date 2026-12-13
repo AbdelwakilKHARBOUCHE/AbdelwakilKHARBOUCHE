@@ -1,123 +1,191 @@
- 
-<div align="center">
+&#x20;\<div align="center">
 
-# `A35` — Abdelwakil Kharbouche
+# A35
 
-### Applied Mathematics · Machine Intelligence · Software Engineering
+**ABDELWAKIL KHARBOUCHE**
 
-*Building ideas. Engineering intelligence. Turning knowledge into proof.*
+`APPLIED MATHEMATICS` · `MACHINE INTELLIGENCE` · `SOFTWARE ENGINEERING`
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-A35-00D9FF?style=for-the-badge&logo=vercel&logoColor=white)](https://abdelwakil-kharbouche.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB-ABDELWAKIL-111111?style=for-the-badge&logo=github)](https://github.com/AbdelwakilKHARBOUCHE)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdelwakil-kharbouche-14b21b234/)
+[Portfolio](https://abdelwakil-kharbouche.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdelwakil-kharbouche-14b21b234/) · [GitHub](https://github.com/AbdelwakilKHARBOUCHE)
 
-</div>
+\</div>
 
 ---
 
-# 01 / INTRO
+\<div align="center">
 
-```text
-IDENTITY      : A35 / Abdelwakil Kharbouche
-FIELD         : Applied Mathematics & Machine Intelligence
-EDUCATION     : Master's Degree — MAIM
-UNIVERSITY    : Université Mohammed Premier
-FOCUS         : AI / ML / Deep Learning / Software Engineering
-LOCATION      : Morocco
-STATUS        : Learning. Building. Experimenting.
-```
+### ◉ INTRO
 
-I'm an Applied Mathematics and Machine Intelligence student interested in the intersection of mathematics, artificial intelligence and software engineering.
+\</div>
 
-I enjoy understanding how things work, experimenting with technologies and transforming complex ideas into practical applications.
+\<table>
+\<tr>
+\<td width="75%" bgcolor="#0D1117">
 
-My approach is simple:
+**> ABOUT**
 
-**Understand → Experiment → Build → Test → Improve.**
+### Abdelwakil Kharbouche
 
-### Current focus
+Applied Mathematics & Machine Intelligence student.
 
-- Artificial Intelligence & Machine Learning
-- Deep Learning and Neural Networks
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Applied Mathematics and Probability
-- Software Engineering and AI-powered applications
+Interested in AI, mathematics, machine learning and software engineering.
 
-### Technologies
+*Building things. Exploring ideas. Turning theory into practice.*
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,html,css,react,tailwind,vite,firebase,git,github,vscode,linux&theme=dark" />
-</p>
+`Morocco` · `MAIM` · `AI / ML`
+
+\</td> \<td width="25%" align="center" bgcolor="#0D1117">
+
+\<img src="[https://github.com/AbdelwakilKHARBOUCHE.png](https://github.com/AbdelwakilKHARBOUCHE.png)" width="110" alt="A35 avatar"/>
+
+**A35**
+
+\</td> \</tr> \</table>
 
 ---
 
-# 02 / STATS
+\<div align="center">
 
-### GitHub Overview
+### ◉ STATS
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbdelwakilKHARBOUCHE&show_icons=true&hide_border=true&bg_color=080D18&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelwakilKHARBOUCHE&layout=compact&hide_border=true&bg_color=080D18&title_color=00D9FF&text_color=C9D1D9" />
-</p>
+\</div>
 
-### Contribution Streak
+\<table>
+\<tr>
+\<td align="center" width="25%" bgcolor="#0D1117">
 
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE&theme=transparent&hide_border=true&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
-</p>
+**COMMITS**
 
-### Contribution Activity
+\<img src="[https://img.shields.io/github/commit-activity/y/AbdelwakilKHARBOUCHE?style=flat&color=238636&label=](https://img.shields.io/github/commit-activity/y/AbdelwakilKHARBOUCHE?style=flat\&color=238636\&label=)"/>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE&bg_color=080D18&color=00D9FF&line=0077FF&point=FFFFFF&area=true&hide_border=true" />
-</p>
+\</td>
+\<td align="center" width="25%" bgcolor="#0D1117">
+
+**REPOSITORIES**
+
+\<img src="[https://img.shields.io/badge/DATA-GitHub-216E39?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/DATA-GitHub-216E39?style=flat\&logo=github\&logoColor=white)"/>
+
+\</td> \<td align="center" width="25%" bgcolor="#0D1117">
+
+**FOLLOWERS**
+
+\<img src="[https://img.shields.io/github/followers/AbdelwakilKHARBOUCHE?style=flat&color=216E39&label=](https://img.shields.io/github/followers/AbdelwakilKHARBOUCHE?style=flat\&color=216E39\&label=)"/>
+
+\</td>
+\<td align="center" width="25%" bgcolor="#0D1117">
+
+**STARS**
+
+\<img src="[https://img.shields.io/github/stars/AbdelwakilKHARBOUCHE?style=flat&color=216E39&label=](https://img.shields.io/github/stars/AbdelwakilKHARBOUCHE?style=flat\&color=216E39\&label=)"/>
+
+\</td>
+\</tr>
+\</table>
+
+\<table> \<tr> \<td bgcolor="#0D1117" width="100%">
+
+**> ACTIVITY**
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE&bg_color=0d1117&color=3fb950&line=238636&point=3fb950&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE\&bg_color=0d1117\&color=3fb950\&line=238636\&point=3fb950\&area=true\&hide_border=true)" width="100%" alt="Contribution activity"/>
+
+\</td>
+\</tr>
+\</table>
+
+\<table> \<tr> \<td align="center" bgcolor="#0D1117">
+
+**CURRENT STREAK**
+
+\<img src="[https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE&theme=dark&hide_border=true&background=0D1117&ring=238636&fire=3FB950&currStreakLabel=3FB950](https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE\&theme=dark\&hide_border=true\&background=0D1117\&ring=238636\&fire=3FB950\&currStreakLabel=3FB950)" width="100%" alt="GitHub streak"/>
+
+\</td> \</tr> \</table>
 
 ---
 
-# 03 / PROOF
+\<div align="center">
 
-> Less talking. More building.
+### ◉ PROOF
 
-### Selected Projects
+\</div>
 
-| Project | Description | Domain |
-|---|---|---|
-| **MLP — My Life Planner** | Personal productivity and life-management platform | Software / AI |
-| **AURA** | AI-powered personal assistant | Artificial Intelligence |
-| **MAIM Knowledge Assistant** | Academic RAG assistant for research and knowledge retrieval | LLM / RAG |
-| **PROBA LAB** | Probability, statistics and simulation practical work | Applied Mathematics |
-| **A35 PROBA LAB** | Academic learning and experimentation | Mathematics |
+**> SELECTED PROJECTS**
 
-### Technical Experiments
+\<table> \<tr> \<td width="50%" bgcolor="#0D1117">
 
-- Numerical methods: Euler, Heun, RK2 and RK4.
-- Machine Learning: MLP, classification and prediction.
-- RAG architectures: embeddings, FAISS and reranking.
-- Computer vision: OpenCV and YOLO experiments.
-- Scientific computing: Python, NumPy, SymPy and Matplotlib.
+\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)"> \<img src="[https://img.shields.io/badge/MLP-A35-216E39?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/MLP-A35-216E39?style=for-the-badge\&logo=react\&logoColor=white)"/> \</a>
 
-### Real Work & Evidence
+**MLP — My Life Planner**
 
-**Explore the actual source code, implementations and development history:**
+Personal productivity and life-management platform.
 
-- [All public repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)
-- [Portfolio & selected work](https://abdelwakil-kharbouche.vercel.app/)
-- [GitHub contribution history](https://github.com/AbdelwakilKHARBOUCHE?tab=overview)
-- [Professional profile](https://www.linkedin.com/in/abdelwakil-kharbouche-14b21b234/)
+`React` `TypeScript` `Firebase`
 
-*Project descriptions represent my development and academic work. Explore the repositories for implementation details and available demonstrations.*
+\</td>
+\<td width="50%" bgcolor="#0D1117">
+
+\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)"> \<img src="[https://img.shields.io/badge/AURA-AI-216E39?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AURA-AI-216E39?style=for-the-badge\&logo=openai\&logoColor=white)"/> \</a>
+
+**AURA — AI Assistant**
+
+An AI-powered personal assistant.
+
+`Python` `LLM` `Groq`
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" bgcolor="#0D1117">
+
+\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)">
+\<img src="[https://img.shields.io/badge/MAIM-KNOWLEDGE-216E39?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/MAIM-KNOWLEDGE-216E39?style=for-the-badge\&logo=python\&logoColor=white)"/>
+\</a>
+
+**MAIM Knowledge Assistant**
+
+Academic research assistant using RAG.
+
+`Python` `FAISS` `Embeddings`
+
+\</td>
+\<td width="50%" bgcolor="#0D1117">
+
+\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)">
+\<img src="[https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge&logo=latex&logoColor=white](https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge\&logo=latex\&logoColor=white)"/>
+\</a>
+
+**PROBA LAB — By A35**
+
+Probability, statistics and simulation practical work.
+
+`Python` `LaTeX` `Mathematics`
+
+\</td>
+\</tr>
+\</table>
+
+**> TECHNICAL TOOLKIT**
+
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts,react,html,css,tailwind,firebase,git,github,linux,vscode,tensorflow,pytorch&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,ts,react,html,css,tailwind,firebase,git,github,linux,vscode,tensorflow,pytorch\&theme=dark)"/> \</p>
+
+**> EXPERIMENTS & RESEARCH**
+
+- Machine Learning and Neural Networks
+- Deep Learning architectures
+- Large Language Models and RAG
+- Numerical methods and differential equations
+- Probability, statistics and stochastic simulations
+- Computer vision and scientific computing
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### A35 / PERSONAL PHILOSOPHY
+### A35 / END OF TRANSMISSION
 
 **"Become better than yesterday, not better than everyone."**
 
-Building in silence. Letting the work speak.
 
-<img src="https://img.shields.io/badge/ENGINEERED%20BY-A35-00D9FF?style=for-the-badge&labelColor=080D18" />
 
-</div>
+\<img src="[https://komarev.com/ghpvc/?username=AbdelwakilKHARBOUCHE&style=flat-square&color=238636&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=AbdelwakilKHARBOUCHE\&style=flat-square\&color=238636\&label=PROFILE+VIEWS)"/>
+
+\</div>
