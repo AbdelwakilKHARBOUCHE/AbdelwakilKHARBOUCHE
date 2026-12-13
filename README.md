@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # A35
 
@@ -8,11 +8,11 @@
 
 [Portfolio](https://abdelwakil-kharbouche.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdelwakil-kharbouche-14b21b234/) · [GitHub](https://github.com/AbdelwakilKHARBOUCHE)
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### ◉ INTRO
 
@@ -33,10 +33,9 @@ Interested in AI, mathematics, machine learning and software engineering.
 *Building things. Exploring ideas. Turning theory into practice.*
 
 `Morocco` · `MAIM` · `AI / ML`
+</td> \<td width="25%" align="center" bgcolor="#0D1117">
 
-\</td> \<td width="25%" align="center" bgcolor="#0D1117">
-
-\<img src="[https://github.com/AbdelwakilKHARBOUCHE.png](https://github.com/AbdelwakilKHARBOUCHE.png)" width="110" alt="A35 avatar"/>
+<img src="[https://github.com/AbdelwakilKHARBOUCHE.png](https://github.com/AbdelwakilKHARBOUCHE.png)" width="110" alt="A35 avatar"/>
 
 **A35**
 
