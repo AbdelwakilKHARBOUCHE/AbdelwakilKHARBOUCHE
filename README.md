@@ -146,12 +146,9 @@ Academic research assistant using RAG.
 
 `Python` `FAISS` `Embeddings`
 
-\</td>
-\<td width="50%" bgcolor="#0D1117">
+\</td> \<td width="50%" bgcolor="#0D1117">
 
-\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)">
-\<img src="[https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge&logo=latex&logoColor=white](https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge\&logo=latex\&logoColor=white)"/>
-\</a>
+\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)"> \<img src="[https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge&logo=latex&logoColor=white](https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge\&logo=latex\&logoColor=white)"/> \</a>
 
 **PROBA LAB — By A35**
 
