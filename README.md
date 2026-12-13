@@ -1,8 +1,9 @@
+
 <div align="center">
 
 # A35
 
-**ABDELWAKIL KHARBOUCHE**
+### ABDELWAKIL KHARBOUCHE
 
 `APPLIED MATHEMATICS` · `MACHINE INTELLIGENCE` · `SOFTWARE ENGINEERING`
 
@@ -14,174 +15,239 @@
 
 <div align="center">
 
-### ◉ INTRO
+## ◉ INTRO
 
-\</div>
+</div>
 
-\<table>
-\<tr>
-\<td width="75%" bgcolor="#0D1117">
+<table>
+<tr>
+<td width="75%" valign="middle">
 
-**> ABOUT**
+<strong> &gt; ABOUT</strong>
 
 ### Abdelwakil Kharbouche
 
 Applied Mathematics & Machine Intelligence student.
 
-Interested in AI, mathematics, machine learning and software engineering.
+Interested in artificial intelligence, mathematics, machine learning and software engineering.
 
-*Building things. Exploring ideas. Turning theory into practice.*
+<em>Building things. Exploring ideas. Turning theory into practice.</em>
 
-`Morocco` · `MAIM` · `AI / ML`
-</td> \<td width="25%" align="center" bgcolor="#0D1117">
+`MOROCCO` · `MAIM` · `AI / ML`
 
-<img src="[https://github.com/AbdelwakilKHARBOUCHE.png](https://github.com/AbdelwakilKHARBOUCHE.png)" width="110" alt="A35 avatar"/>
+</td>
+<td width="25%" align="center" valign="middle">
 
-**A35**
+<img src="https://github.com/AbdelwakilKHARBOUCHE.png" width="110" alt="A35 profile avatar"/>
 
-\</td> \</tr> \</table>
+<strong>A35</strong>
 
----
-
-\<div align="center">
-
-### ◉ STATS
-
-\</div>
-
-\<table>
-\<tr>
-\<td align="center" width="25%" bgcolor="#0D1117">
-
-**COMMITS**
-
-\<img src="[https://img.shields.io/github/commit-activity/y/AbdelwakilKHARBOUCHE?style=flat&color=238636&label=](https://img.shields.io/github/commit-activity/y/AbdelwakilKHARBOUCHE?style=flat\&color=238636\&label=)"/>
-
-\</td>
-\<td align="center" width="25%" bgcolor="#0D1117">
-
-**REPOSITORIES**
-
-\<img src="[https://img.shields.io/badge/DATA-GitHub-216E39?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/DATA-GitHub-216E39?style=flat\&logo=github\&logoColor=white)"/>
-
-\</td> \<td align="center" width="25%" bgcolor="#0D1117">
-
-**FOLLOWERS**
-
-\<img src="[https://img.shields.io/github/followers/AbdelwakilKHARBOUCHE?style=flat&color=216E39&label=](https://img.shields.io/github/followers/AbdelwakilKHARBOUCHE?style=flat\&color=216E39\&label=)"/>
-
-\</td>
-\<td align="center" width="25%" bgcolor="#0D1117">
-
-**STARS**
-
-\<img src="[https://img.shields.io/github/stars/AbdelwakilKHARBOUCHE?style=flat&color=216E39&label=](https://img.shields.io/github/stars/AbdelwakilKHARBOUCHE?style=flat\&color=216E39\&label=)"/>
-
-\</td>
-\</tr>
-\</table>
-
-\<table> \<tr> \<td bgcolor="#0D1117" width="100%">
-
-**> ACTIVITY**
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE&bg_color=0d1117&color=3fb950&line=238636&point=3fb950&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE\&bg_color=0d1117\&color=3fb950\&line=238636\&point=3fb950\&area=true\&hide_border=true)" width="100%" alt="Contribution activity"/>
-
-\</td>
-\</tr>
-\</table>
-
-\<table> \<tr> \<td align="center" bgcolor="#0D1117">
-
-**CURRENT STREAK**
-
-\<img src="[https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE&theme=dark&hide_border=true&background=0D1117&ring=238636&fire=3FB950&currStreakLabel=3FB950](https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE\&theme=dark\&hide_border=true\&background=0D1117\&ring=238636\&fire=3FB950\&currStreakLabel=3FB950)" width="100%" alt="GitHub streak"/>
-
-\</td> \</tr> \</table>
+</td>
+</tr>
+</table>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### ◉ PROOF
+## ◉ STATS
 
-\</div>
+</div>
 
-**> SELECTED PROJECTS**
+<table>
+<tr>
+<td align="center" width="25%">
 
-\<table> \<tr> \<td width="50%" bgcolor="#0D1117">
+<strong>COMMITS</strong>
 
-\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)"> \<img src="[https://img.shields.io/badge/MLP-A35-216E39?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/MLP-A35-216E39?style=for-the-badge\&logo=react\&logoColor=white)"/> \</a>
+<img src="https://img.shields.io/github/commit-activity/y/AbdelwakilKHARBOUCHE?style=flat&color=238636&label=YEARLY" alt="Yearly commits"/>
 
-**MLP — My Life Planner**
+</td>
+<td align="center" width="25%">
+
+<strong>REPOSITORIES</strong>
+
+<img src="https://img.shields.io/github/repos/AbdelwakilKHARBOUCHE?style=flat&color=238636&label=PUBLIC" alt="Public repositories"/>
+
+</td>
+<td align="center" width="25%">
+
+<strong>FOLLOWERS</strong>
+
+<img src="https://img.shields.io/github/followers/AbdelwakilKHARBOUCHE?style=flat&color=238636&label=FOLLOWERS" alt="GitHub followers"/>
+
+</td>
+<td align="center" width="25%">
+
+<strong>STARS</strong>
+
+<img src="https://img.shields.io/github/stars/AbdelwakilKHARBOUCHE?style=flat&color=238636&label=STARS" alt="GitHub stars"/>
+
+</td>
+</tr>
+</table>
+
+### &gt; GITHUB OVERVIEW
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AbdelwakilKHARBOUCHE&show_icons=true&hide_border=true&bg_color=0D1117&title_color=3FB950&icon_color=3FB950&text_color=C9D1D9" alt="GitHub statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelwakilKHARBOUCHE&layout=compact&hide_border=true&bg_color=0D1117&title_color=3FB950&text_color=C9D1D9" alt="Most used languages"/>
+
+</div>
+
+### &gt; CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbdelwakilKHARBOUCHE&bg_color=0D1117&color=3FB950&line=238636&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity"/>
+
+</div>
+
+### &gt; CURRENT STREAK
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=AbdelwakilKHARBOUCHE&theme=dark&hide_border=true&background=0D1117&ring=238636&fire=3FB950&currStreakLabel=3FB950" alt="GitHub streak statistics"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◉ PROOF
+
+</div>
+
+### &gt; SELECTED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-MLP-216E39?style=for-the-badge&logo=react&logoColor=white" alt="MLP"/>
+
+</div>
+
+### MLP — My Life Planner
 
 Personal productivity and life-management platform.
 
-`React` `TypeScript` `Firebase`
+<code>React</code> <code>TypeScript</code> <code>Firebase</code>
 
-\</td>
-\<td width="50%" bgcolor="#0D1117">
+[Explore repositories ↗](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)
 
-\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)"> \<img src="[https://img.shields.io/badge/AURA-AI-216E39?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AURA-AI-216E39?style=for-the-badge\&logo=openai\&logoColor=white)"/> \</a>
+</td>
+<td width="50%" valign="top">
 
-**AURA — AI Assistant**
+<div align="center">
+
+<img src="https://img.shields.io/badge/02-AURA_AI-216E39?style=for-the-badge&logo=openai&logoColor=white" alt="AURA"/>
+
+</div>
+
+### AURA — AI Assistant
 
 An AI-powered personal assistant.
 
-`Python` `LLM` `Groq`
+<code>Python</code> <code>LLM</code> <code>Groq</code>
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" bgcolor="#0D1117">
+[Explore repositories ↗](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)
 
-\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)">
-\<img src="[https://img.shields.io/badge/MAIM-KNOWLEDGE-216E39?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/MAIM-KNOWLEDGE-216E39?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**MAIM Knowledge Assistant**
+<div align="center">
 
-Academic research assistant using RAG.
+<img src="https://img.shields.io/badge/03-MAIM_KNOWLEDGE-216E39?style=for-the-badge&logo=python&logoColor=white" alt="MAIM Knowledge Assistant"/>
 
-`Python` `FAISS` `Embeddings`
+</div>
 
-\</td> \<td width="50%" bgcolor="#0D1117">
+### MAIM Knowledge Assistant
 
-\<a href="[https://github.com/AbdelwakilKHARBOUCHE?tab=repositories](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)"> \<img src="[https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge&logo=latex&logoColor=white](https://img.shields.io/badge/PROBA-LAB-216E39?style=for-the-badge\&logo=latex\&logoColor=white)"/> \</a>
+Academic research assistant based on Retrieval-Augmented Generation.
 
-**PROBA LAB — By A35**
+<code>Python</code> <code>FAISS</code> <code>RAG</code>
+
+[Explore repositories ↗](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/04-PROBA_LAB-216E39?style=for-the-badge&logo=latex&logoColor=white" alt="PROBA LAB"/>
+
+</div>
+
+### PROBA LAB — By A35
 
 Probability, statistics and simulation practical work.
 
-`Python` `LaTeX` `Mathematics`
+<code>Python</code> <code>LaTeX</code> <code>Mathematics</code>
 
-\</td>
-\</tr>
-\</table>
+[Explore repositories ↗](https://github.com/AbdelwakilKHARBOUCHE?tab=repositories)
 
-**> TECHNICAL TOOLKIT**
+</td>
+</tr>
+</table>
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts,react,html,css,tailwind,firebase,git,github,linux,vscode,tensorflow,pytorch&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,ts,react,html,css,tailwind,firebase,git,github,linux,vscode,tensorflow,pytorch\&theme=dark)"/> \</p>
+### &gt; TECHNICAL TOOLKIT
 
-**> EXPERIMENTS & RESEARCH**
+<div align="center">
 
-- Machine Learning and Neural Networks
-- Deep Learning architectures
-- Large Language Models and RAG
-- Numerical methods and differential equations
-- Probability, statistics and stochastic simulations
-- Computer vision and scientific computing
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,html,css,tailwind,firebase,git,github,linux,vscode,tensorflow,pytorch&theme=dark" alt="Technical skills"/>
+
+</div>
+
+### &gt; EXPERIMENTS & RESEARCH
+
+<table>
+<tr>
+<td width="50%">
+
+- Machine Learning
+- Neural Networks
+- Deep Learning
+- Large Language Models
+- Retrieval-Augmented Generation
+
+</td>
+<td width="50%">
+
+- Numerical Methods
+- Differential Equations
+- Probability & Statistics
+- Stochastic Simulations
+- Computer Vision
+
+</td>
+</tr>
+</table>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### A35 / END OF TRANSMISSION
 
 **"Become better than yesterday, not better than everyone."**
 
+<br/>
 
+<a href="https://abdelwakil-kharbouche.vercel.app/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio"/>
+</a>
 
-\<img src="[https://komarev.com/ghpvc/?username=AbdelwakilKHARBOUCHE&style=flat-square&color=238636&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=AbdelwakilKHARBOUCHE\&style=flat-square\&color=238636\&label=PROFILE+VIEWS)"/>
+<br/><br/>
 
-\</div>
+<img src="https://komarev.com/ghpvc/?username=AbdelwakilKHARBOUCHE&style=flat-square&color=238636&label=PROFILE+VIEWS" alt="Profile views"/>
+
+</div>
+
